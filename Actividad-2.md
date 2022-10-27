@@ -58,6 +58,26 @@ def getListOfProcessSortedByMemory():
 
 ```
 ```Python
+def parseFrec():
+    tmp_frec = str(psutil.cpu_freq())
+    i = tmp_frec.find("current=") + 8
+    f = tmp_frec.index(",")
+    tmp_frec = tmp_frec[i:f].strip()
+    return tmp_frec
+
+def parseMem():
+    tmp_mem = str(psutil.virtual_memory())
+    i = tmp_mem.find("percent=") + 8
+    f = tmp_mem.index(",", i)
+    tmp_mem = tmp_mem[i:f].strip()
+    return tmp_mem
+
+def parseProc():
+    tmp_proc = str(proc[0])
+    i = tmp_proc.find("'name':") + 9
+    f = tmp_proc.index("'", i)
+    tmp_proc = tmp_proc[i:f].strip()
+    return tmp_proc
 ```
 ```Python
 ```
