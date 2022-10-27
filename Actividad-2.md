@@ -25,7 +25,7 @@ config = {
 "appId": "1:270923728104:web:8525a5e22d28e1f7a7355d"
 }
 ```
-Se crea el objeto de la base de datos y se inicializa 
+Se crea el objeto de la base de datos para publicar los datos en la colección creada
 ```Python 
 firebase = pyrebase.initialize_app(config)
 db = firebase.database()
@@ -96,6 +96,8 @@ for users in all_users.each():
     print(users.val())
     print(users.key())
 ```
+
+Para poder publicar en las demás bases de datos de los equipos, solo se cambia la parte de la configuración y se colocan los datos de cada uno, por ejemplo, para la base de datos de Anthony se vería de la siguiente forma
 
 
 Visualización en Firebase:
