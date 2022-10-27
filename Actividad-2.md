@@ -25,7 +25,7 @@ config = {
 "appId": "1:270923728104:web:8525a5e22d28e1f7a7355d"
 }
 ```
-
+Se crea el objeto de la base de datos y se inicializa 
 ```Python 
 firebase = pyrebase.initialize_app(config)
 db = firebase.database()
