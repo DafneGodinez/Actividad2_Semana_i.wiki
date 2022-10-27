@@ -12,6 +12,23 @@ import psutil
 import pyrebase
 ```
 
+Configuración de mi base de datos
+
+```Python 
+config = {
+"apiKey": "AIzaSyC7RSVPwD1ZYsX_qQDUxWC_kGHofArUtWA",
+"authDomain": "semana-i-esp32-dafne.firebaseapp.com",
+"databaseURL": "https://semana-i-esp32-dafne-default-rtdb.firebaseio.com",
+"projectId": "semana-i-esp32-dafne",
+"storageBucket": "semana-i-esp32-dafne.appspot.com",
+"messagingSenderId": "270923728104",
+"appId": "1:270923728104:web:8525a5e22d28e1f7a7355d"
+}
+```
+
+```Python 
+```
+
 
 
 Resultados:
