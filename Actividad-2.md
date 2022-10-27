@@ -35,7 +35,7 @@ db = firebase.database()
 # reading some atributes of the onKey elements
 all_users = db.child("users").get()
 ```
-
+Método para ordenar los procesos que más consumen memoria
 ```Python
 def getListOfProcessSortedByMemory():
     '''
@@ -57,6 +57,7 @@ def getListOfProcessSortedByMemory():
     return listOfProcObjects
 
 ```
+Métodos para parsear los datos de frecuencia, memoria y procesos
 ```Python
 def parseFrec():
     tmp_frec = str(psutil.cpu_freq())
@@ -79,16 +80,7 @@ def parseProc():
     tmp_proc = tmp_proc[i:f].strip()
     return tmp_proc
 ```
-```Python
-firebase = pyrebase.initialize_app(config)
-db = firebase.database()
-
-# accesing database in firebase
-db = firebase.database()
-# reading some atributes of the onKey elements
-all_users = db.child("users").get()
-```
-
+Código para obtener los datos, parsearlos y mandarlos, imprime si el update de los datos fue exitoso, y hace un delay para enviar de nuevo datos 
 ```Python
 proc = getListOfProcessSortedByMemory()
 
@@ -106,6 +98,14 @@ for users in all_users.each():
 ```
 
 
-Resultados:
+Visualización en Firebase:
+
+![WhatsApp Image 2022-10-27 at 12 53 54 PM](https://user-images.githubusercontent.com/100607631/198385961-79775508-c1ff-4b7e-88fc-bf57d0b14a3b.jpeg)
+
+![WhatsApp Image 2022-10-27 at 12 53 54 PM(1)](https://user-images.githubusercontent.com/100607631/198385776-d6f7ba39-382c-4fb6-9037-d27dd1bfeb45.jpeg)
+
+
+
+
 
 Video:
