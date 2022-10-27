@@ -80,6 +80,29 @@ def parseProc():
     return tmp_proc
 ```
 ```Python
+firebase = pyrebase.initialize_app(config)
+db = firebase.database()
+
+# accesing database in firebase
+db = firebase.database()
+# reading some atributes of the onKey elements
+all_users = db.child("users").get()
+```
+
+```Python
+proc = getListOfProcessSortedByMemory()
+
+while True:
+    proc = getListOfProcessSortedByMemory()
+    # create your onKey, for label elements
+    # update elements
+    db.child("users").child("Dafne").push({"frec":str(parseFrec()), "nuc":str(psutil.cpu_count()), "uso":str(psutil.cpu_percent(4)), "mem":str(parseMem()), "proc":str(parseProc())})
+    print("Data updated successfully ")
+    time.sleep(30)
+
+for users in all_users.each():
+    print(users.val())
+    print(users.key())
 ```
 
 
