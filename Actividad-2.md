@@ -97,7 +97,20 @@ for users in all_users.each():
     print(users.key())
 ```
 
-Para poder publicar en las demás bases de datos de los equipos, solo se cambia la parte de la configuración y se colocan los datos de cada uno, por ejemplo, para la base de datos de Anthony se vería de la siguiente forma
+Para poder publicar en las demás bases de datos de los equipos, solo se cambia la parte de la configuración y se colocan los datos de cada uno, por ejemplo, para la publicar mis datos en la base de datos de Anthony el código se vería de la siguiente forma:
+
+```Python
+config = {
+"apiKey" : "AIzaSyD57f8TRtQUYN76L04l-e7QYyVSmROWiNI",
+"authDomain" : "esp32-anthony.firebaseapp.com",
+"databaseURL" : "https://esp32-anthony-default-rtdb.firebaseio.com",
+"projectId" : "esp32-anthony",
+"storageBucket" : "esp32-anthony.appspot.com",
+"messagingSenderId" : "1031989251866",
+"appId" : "1:1031989251866:web:80ebc1ffeeefb86f1ba6a3"
+}
+```
+Y se haría de la misma manera con las demás BD de los compañeros
 
 
 Visualización en Firebase:
@@ -107,7 +120,7 @@ Visualización en Firebase:
 ![WhatsApp Image 2022-10-27 at 12 53 54 PM(1)](https://user-images.githubusercontent.com/100607631/198385776-d6f7ba39-382c-4fb6-9037-d27dd1bfeb45.jpeg)
 
 
-
-
-
 Video:
+
+https://youtu.be/C9hbYOXCtgA
+
