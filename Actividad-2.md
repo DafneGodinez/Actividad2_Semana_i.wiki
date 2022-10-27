@@ -27,8 +27,21 @@ config = {
 ```
 
 ```Python 
+firebase = pyrebase.initialize_app(config)
+db = firebase.database()
+
+# accesing database in firebase
+db = firebase.database()
+# reading some atributes of the onKey elements
+all_users = db.child("users").get()
 ```
 
+```Python
+```
+```Python
+```
+```Python
+```
 
 
 Resultados:
