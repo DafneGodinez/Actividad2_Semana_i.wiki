@@ -124,3 +124,9 @@ Video:
 
 https://youtu.be/C9hbYOXCtgA
 
+Nota:
+
+Por cuestiones de la instalación en mi computadora, no fue posible correr el programa, pero trabajé con Moisés y desde su compu mandé mis datos a los demás 
+
+ 
+
